@@ -1,0 +1,6 @@
+{
+  "name": "M&G Fashion",
+  "description": "A premium fashion catalog and boutique showcase featuring high-end apparel and Rwandan craftsmanship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
